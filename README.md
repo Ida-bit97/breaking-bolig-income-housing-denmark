@@ -21,7 +21,7 @@ Team project from the Data Analytics course at ReDI School of Digital Integratio
   - Property: home sales, average prices and price index by region and property type (quarterly)
 - Coverage: 4.9 million income recipients, 5 regions, 98 municipalities, 2020–2024, plus Q2 2026 for housing (2025 and Q1 2026 are not in the housing data)
 - Cleaned in Python, aggregated to region × year before joining, modelled and visualised in Power BI
-- Cleaning decisions are summarised in `docs/Income_Property_Key_Data_Cleaning_Findings.pdf`. The cleaning was done in several notebooks and logs that are not included in this repository.
+- Cleaning decisions are summarised in `data-preprocessing/Income_Property_Key_Data_Cleaning_Findings.pdf`. The cleaning was done in several notebooks and logs that are not included in this repository.
 
 ## Key findings
 
@@ -67,12 +67,12 @@ We discussed every part of the work together and agreed on the details as a team
 ```
 breaking-bolig/
 ├── README.md
-├── data/             # final cleaned income and property datasets
-├── python-analysis/  # Python scripts: income regression, sales data prep for Power BI
-├── docs/             # data cleaning findings (two authors)
-├── powerbi-analysis/ # two dashboards (.pbix): Daria (3 pages), Sunita (2 pages)
-├── images/           # screenshots of both dashboards
-└── presentation/     # final deck (PDF and PPTX)
+├── data/               # final cleaned income and property datasets
+├── python-analysis/    # Python scripts: income regression, sales data prep for Power BI
+├── data-preprocessing/ # data cleaning findings (two authors)
+├── powerbi-analysis/   # two dashboards (.pbix): Daria (3 pages), Sunita (2 pages)
+├── images/             # screenshots of both dashboards
+└── presentation/       # final deck (PDF and PPTX)
 ```
 
 To reproduce the Python results, run the scripts from the repo root (they read from `data/`):
