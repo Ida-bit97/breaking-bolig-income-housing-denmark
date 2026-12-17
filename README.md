@@ -4,7 +4,7 @@ Danes earned 17% more in 2024 than in 2020. Sounds great, until you adjust for i
 
 Team project from the Data Analytics course at ReDI School of Digital Integration (Aarhus, Fall 2026). We presented it as a TV news show, "Breaking Bolig".
 
-![Dashboard overview](images/dashboard_overview.png)
+![Dashboard overview](images/daria_income_categories.png)
 
 ## Questions
 
