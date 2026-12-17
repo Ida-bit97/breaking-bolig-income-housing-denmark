@@ -58,7 +58,7 @@ We discussed every part of the work together and agreed on the details as a team
   - Income: nominal vs real income growth, real income by region over time, average income by region, and a municipality view with outliers excluded
   - Income categories: income by education and sex, income map by municipality, the regression result, and the ratio cards (education ratio, women vs men)
   - Housing Market: sales over time (with the 2025 data gap shown instead of hidden), sales index by property type (2020 = 100), peak-to-low fall by region, and prices vs sales with a property-type and region slicer
-- Ran the weighted regression that splits income differences between education, sex and municipality (`analysis/income_regression.py`)
+- Ran the weighted regression that splits income differences between education, sex and municipality (`python-analysis/income_regression.py`)
 - Wrote the analysis document for these sections (visuals, filters, conclusions and caveats)
 - Revised and adjusted the slides for my part of the story (slides 6–12: income and housing). The deck was prepared by Rasha Matta.
 
@@ -67,12 +67,12 @@ We discussed every part of the work together and agreed on the details as a team
 ```
 breaking-bolig/
 ├── README.md
-├── data/               # final cleaned income and property datasets
-├── python-analysis/    # Python scripts: income regression, sales data prep for Power BI
-├── data-preprocessing/ # data cleaning findings (two authors)
-├── powerbi-analysis/   # two dashboards (.pbix): Daria (3 pages), Sunita (2 pages)
-├── images/             # screenshots of both dashboards
-└── presentation/       # final deck (PDF and PPTX)
+├── data/                 # final cleaned income and property datasets
+├── data-preprocessing/   # data cleaning findings (two authors)
+├── python-analysis/      # income regression, data prep for the sales charts
+├── powerbi-analysis/     # two dashboards (.pbix): Daria (3 pages), Sunita (2 pages)
+├── images/               # screenshots of both dashboards
+└── presentation/         # final deck (PDF and PPTX)
 ```
 
 To reproduce the Python results, run the scripts from the repo root (they read from `data/`):
