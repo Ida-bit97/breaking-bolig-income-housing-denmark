@@ -54,7 +54,7 @@ We discussed every part of the work together and agreed on the details as a team
 
 ## My contribution (Daria Ivchenko)
 
-- Built three pages of the Power BI dashboard (`powerbi/dashboard_daria.pbix`), including the DAX measures and slicers
+- Built three pages of the Power BI dashboard (`powerbi-analysis/dashboard_daria.pbix`), including the DAX measures and slicers
   - Income: nominal vs real income growth, real income by region over time, average income by region, and a municipality view with outliers excluded
   - Income categories: income by education and sex, income map by municipality, the regression result, and the ratio cards (education ratio, women vs men)
   - Housing Market: sales over time (with the 2025 data gap shown instead of hidden), sales index by property type (2020 = 100), peak-to-low fall by region, and prices vs sales with a property-type and region slicer
@@ -67,20 +67,20 @@ We discussed every part of the work together and agreed on the details as a team
 ```
 breaking-bolig/
 ├── README.md
-├── data/            # final cleaned income and property datasets
-├── analysis/        # Python scripts: income regression, sales data prep for Power BI
-├── docs/            # data cleaning findings (two authors)
-├── powerbi/         # two dashboards (.pbix): Daria (3 pages), Sunita (2 pages)
-├── images/          # screenshots of both dashboards
-└── presentation/    # final deck (PDF and PPTX)
+├── data/             # final cleaned income and property datasets
+├── python-analysis/  # Python scripts: income regression, sales data prep for Power BI
+├── docs/             # data cleaning findings (two authors)
+├── powerbi-analysis/ # two dashboards (.pbix): Daria (3 pages), Sunita (2 pages)
+├── images/           # screenshots of both dashboards
+└── presentation/     # final deck (PDF and PPTX)
 ```
 
 To reproduce the Python results, run the scripts from the repo root (they read from `data/`):
 
 ```
 pip install pandas statsmodels
-python analysis/income_regression.py
-python analysis/sales_per_quarter_prep.py
+python python-analysis/income_regression.py
+python python-analysis/sales_per_quarter_prep.py
 ```
 
 ## Tools
